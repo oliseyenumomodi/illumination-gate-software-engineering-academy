@@ -5,11 +5,17 @@
 # Illumination Gate Software Engineering Academy
 
 [![YouTube](https://img.shields.io/badge/YouTube-Oliseyenum%20Omodi-red?logo=youtube)](https://www.youtube.com/@oliseyenumomodi)
-[![Website](https://img.shields.io/badge/Website-oliseyenum.dev-purple)](https://oliseyenum.dev)
+[![Website](https://img.shields.io/badge/Website-oliseyenum.tech-purple)](https://oliseyenum.tech)
 
 A complete **self-paced software engineering reference library** created by **Oliseyenum Omodi (Oliseyenum Studio)** and powered by Illumination Gate.
 
 Learners choose their own pace. The resources remain ordered so that prerequisites and engineering concepts build correctly.
+
+## Start here: Choose a project
+
+- **New to software engineering?** Read [Getting Started](./GETTING_STARTED.md), then open [Phase 00: Computing Foundations](./phases/phase-00.md).
+- **Here for data or AI?** Start with the [Phase 12 Sales Dashboard](https://github.com/oliseyenumomodi/phase-12-data-analysis-and-business-intelligence#start-here-executive-sales-dashboard) or the [Phase 13 Customer Support Assistant](https://github.com/oliseyenumomodi/phase-13-ai-engineering#start-here-customer-support-assistant).
+- **Prefer a short exercise first?** Try the [Studio’s online courses and practice labs](https://oliseyenum.tech/learn).
 
 ## Learning model
 
